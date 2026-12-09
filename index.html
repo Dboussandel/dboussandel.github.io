@@ -20,7 +20,10 @@
 <meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Dhia Eddine Boussandel", "url": "https://dboussandel.github.io/", "jobTitle": "Senior Front-end & AI Engineer", "description": "Consultant freelance Senior Front-end & AI Engineer à Paris : React, TypeScript, Node.js et IA générative (RAG, agents). Missions en banque d'investissement, banque et crédit. Réservez un appel découverte.", "image": "https://dboussandel.github.io/og-image.png", "address": {"@type": "PostalAddress", "addressLocality": "Puteaux", "addressRegion": "Île-de-France", "addressCountry": "FR"}, "sameAs": ["https://www.linkedin.com/in/dhia-eddine-boussandel/", "https://www.malt.fr/profile/dhiaeddinebousandel", "https://github.com/Dboussandel"], "knowsAbout": ["React", "TypeScript", "Node.js", "NestJS", "Micro-frontends", "Accessibility RGAA WCAG", "Generative AI", "RAG", "AI agents", "LangGraph", "AWS"], "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "AWS Certified Developer – Associate"}, "knowsLanguage": ["fr", "ar", "en"]}</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 /* VOICE  work: senior consultant, sober, precise, confident
@@ -50,6 +53,8 @@ a{color:inherit}
 <body>
 
 <style>
+.skip{position:absolute;left:-999px;top:8px;z-index:20;background:#fff;color:#00463c;padding:10px 14px;border-radius:8px;font-weight:600}
+.skip:focus{left:12px}
 .top{position:sticky;top:0;z-index:10;background:var(--green);color:#fff;padding-inline:max(5vw,16px)}
 .top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 .logo{font-family:"Inter Tight";font-weight:700;font-size:18px;text-decoration:none;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -64,6 +69,7 @@ a{color:inherit}
 @media(max-width:1020px){.nav{display:none}}
 @media(max-width:560px){.top .btn{display:none}.logo span{display:none}}
 </style>
+<a class="skip" href="#offre" data-i="skip">Aller au contenu</a>
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#accueil">Dhia Eddine Boussandel <span data-i="tagline">· Freelance</span></a>
@@ -98,6 +104,7 @@ a{color:inherit}
 .legend i{display:inline-block;width:22px;height:6px;border-radius:3px;vertical-align:middle;margin-right:8px}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr}}
 </style>
+<main id="contenu">
 <section class="band hero" id="accueil">
   <div class="wrap">
     <div class="grid">
@@ -312,24 +319,26 @@ a{color:inherit}
         <a class="btn alt" href="https://www.linkedin.com/in/dhia-eddine-boussandel/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <div class="links"><a class="btn alt" href="Dhia_Eddine_Boussandel_CV.pdf" target="_blank" rel="noopener" download data-cv="Dhia_Eddine_Boussandel_CV.pdf" data-cv-fr="Dhia_Eddine_Boussandel_CV.pdf" data-cv-en="Dhia_Eddine_Boussandel_Resume_EN.pdf" data-i="cvBtn2">CV synthétique (2 pages)</a><a class="btn alt" href="Dhia_Eddine_Boussandel_CV_detaille.pdf" target="_blank" rel="noopener" download data-cv="Dhia_Eddine_Boussandel_CV_detaille.pdf" data-cv-fr="Dhia_Eddine_Boussandel_CV_detaille.pdf" data-cv-en="Dhia_Eddine_Boussandel_Resume_EN_detailed.pdf" data-i="cvBtn3">CV détaillé (5 pages)</a></div>
-      <div class="mail"><span id="em">dhiabsdl94@gmail.com</span><button type="button" id="cp">Copier l'e-mail</button></div>
+      <div class="mail"><span id="em" data-mail></span><button type="button" id="cp">Copier l'e-mail</button></div>
     </div>
   </div>
 </section>
-<footer class="foot"><div class="wrap"><span data-i="foot">© 2026 Dhia Eddine Boussandel · Senior Front-end &amp; AI Engineer freelance</span><span>dhiabsdl94@gmail.com · <a href="https://www.malt.fr/profile/dhiaeddinebousandel" target="_blank" rel="noopener">Malt</a> · <a href="https://www.linkedin.com/in/dhia-eddine-boussandel/" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
+</main>
+<footer class="foot"><div class="wrap"><span data-i="foot">© 2026 Dhia Eddine Boussandel · Senior Front-end &amp; AI Engineer freelance</span><span><span data-mail></span> · <a href="https://www.malt.fr/profile/dhiaeddinebousandel" target="_blank" rel="noopener">Malt</a> · <a href="https://www.linkedin.com/in/dhia-eddine-boussandel/" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
 
 <script>
 {
 /* Lien de réservation : coller ici l'URL Google Agenda / Cal.com / Calendly */
 const BOOKING_URL='https://cal.com/dhia-eddine-boussandel-deb/30min';
-const EMAIL='dhiabsdl94@gmail.com';
+const EMAIL=atob('ZGhpYWJzZGw5NEBnbWFpbC5jb20=');
+document.querySelectorAll('[data-mail]').forEach(e=>{e.textContent=EMAIL});
 const MALT='https://www.malt.fr/profile/dhiaeddinebousandel';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lang='fr';
 
 /* Static strings: FR comes from the HTML, EN from here */
 const EN={
- tagline:'· Freelance',navlabel:'Main navigation',langlabel:'Site language',n1:'Services',n2:'Projects',n3:'Stack',n4:'Approach',n5:'Reviews',n6:'Certifications',ctaTop:'Book a call',
+ tagline:'· Freelance',skip:'Skip to content',navlabel:'Main navigation',langlabel:'Site language',n1:'Services',n2:'Projects',n3:'Stack',n4:'Approach',n5:'Reviews',n6:'Certifications',ctaTop:'Book a call',
  h1:'I build mission-critical front-ends and AI agents that hold up in production.',
  heroLead:'Freelance Senior Front-end Engineer, React and TypeScript. Since 2019 I have shipped applications for banking and lending: B2B client journeys, internal tools, chatbots. Today I add generative AI and agentic workflows to that.',
  tagAws:'AWS certified',cta1:'Book a 30-min call',cta2:'See projects',whoLabel:'At a glance',
