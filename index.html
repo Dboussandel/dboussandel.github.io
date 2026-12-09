@@ -473,7 +473,7 @@ document.querySelectorAll('[data-cv]').forEach(a=>a.addEventListener('click',ev=
 }));
 
 let start='fr';
-try{start=localStorage.getItem('lang')||(/^fr/i.test(navigator.language||'fr')?'fr':'en')}catch(e){}
+try{start=localStorage.getItem('lang')||'fr'}catch(e){}
 if(start==='en')setLang('en');else render();
 }
 </script>
